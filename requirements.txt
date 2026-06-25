@@ -1,0 +1,9 @@
+runpod
+torch
+diffusers
+transformers
+accelerate
+sentencepiece
+protobuf
+pillow
+torchvision
