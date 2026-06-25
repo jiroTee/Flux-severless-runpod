@@ -28,5 +28,9 @@ The obejective of this excercise is to evaluate my ability to use the run pod GP
 docker.io/jirotee/serverless-flux:latest
 
 
+### runpod id endpoint 
+https://api.runpod.ai/v2/a0wsuu7ja0gy33/run
+
+
 ### Test Prompt
 "A Nigerian woman walking through Warsaw Old Town wearing a colorful Ankara fashion gown with head gear, heels, and a woven coconut craft bag"
